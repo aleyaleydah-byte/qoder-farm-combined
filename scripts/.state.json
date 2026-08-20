@@ -1,0 +1,12 @@
+{
+  "ok": 1,
+  "fail": 1,
+  "attempt": 2,
+  "fails": [
+    {
+      "provider": "qoder",
+      "err": "no-session",
+      "ts": 1787195591.1770167
+    }
+  ]
+}
